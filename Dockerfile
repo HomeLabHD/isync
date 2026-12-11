@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.24.4
+FROM docker.io/library/alpine:3.25.0
 
 LABEL maintainer="HomeLabHD <homelabhelp@gmail.com>" \
     org.opencontainers.image.title="isync" \
@@ -9,8 +9,8 @@ LABEL maintainer="HomeLabHD <homelabhelp@gmail.com>" \
     org.opencontainers.image.licenses="GPL-2.0-or-later" \
     org.opencontainers.image.vendor="HomeLabHD"
 
-# renovate: datasource=apk depName=isync registryUrl=https://dl-cdn.alpinelinux.org/alpine/v3.24/community
-ARG ISYNC_VERSION=1.5.1-r1
+# renovate: datasource=apk depName=isync registryUrl=https://dl-cdn.alpinelinux.org/alpine/v3.25/community
+ARG ISYNC_VERSION=1.5.1-r2
 
 ENV HOME=/var/lib/mbsync
 
