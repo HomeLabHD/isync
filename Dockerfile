@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.25.0
+FROM docker.io/library/alpine:3.25.1
 
 LABEL maintainer="HomeLabHD <homelabhelp@gmail.com>" \
     org.opencontainers.image.title="isync" \
